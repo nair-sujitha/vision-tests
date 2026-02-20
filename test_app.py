@@ -11,7 +11,7 @@ from health_check import check_system_health
 import re
 
 # --- CONFIGURATION ---
-GEMINI_API_KEY = "AIzaSyCnufRsLH5E8MyAqEgxu9ogp-DiinyOskQ"
+GEMINI_API_KEY = "your api key"
 MODEL_ID = "gemini-2.5-computer-use-preview-10-2025"
 client = genai.Client(api_key=GEMINI_API_KEY)
 
