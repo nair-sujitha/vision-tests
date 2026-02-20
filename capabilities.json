@@ -1,0 +1,18 @@
+{
+  "android": {
+    "platformName": "Android",
+    "appium:automationName": "UiAutomator2",
+    "appium:deviceName": "emulator-5544",
+    "appium:appPackage": "com.thehomedepotca",
+    "appium:appActivity": "com.thehomedepotca.view.splash.activity.SplashActivity",
+    "appium:noReset": true,
+    "appium:autoGrantPermissions": true,
+    "appium:newCommandTimeout": 3600
+  },
+  "ios": {
+    "platformName": "iOS",
+    "appium:automationName": "XCUITest",
+    "appium:deviceName": "iPhone 15",
+    "appium:bundleId": "com.homedepot.iphone"
+  }
+}

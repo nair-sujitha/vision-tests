@@ -1,0 +1,8 @@
+# Gemini SDK for Computer Use (Vision & Tool Use)
+google-genai>=1.0.0
+
+# MCP SDK to communicate with the Gavrix Server via stdio
+mcp[cli]>=1.2.0
+
+# Optional: For handling .env files if you store your API key there
+python-dotenv
